@@ -117,7 +117,7 @@ export default function Navbar() {
                   initial={{ opacity: 0, y: 8 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: 8 }}
-                  className="absolute right-0 top-full mt-2 glass-strong rounded-xl overflow-hidden min-w-[180px] shadow-xl border border-border"
+                  className="absolute right-0 top-full mt-2 glass-strong rounded-xl bg-gray overflow-hidden min-w-[180px] shadow-xl border border-border"
                 >
                   <p className="text-lg text-muted-foreground px-4 py-2 border-b border-border">Switch Demo Role</p>
                   {DEMO_USERS.map(u => (
