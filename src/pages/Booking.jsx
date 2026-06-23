@@ -716,13 +716,10 @@ export default function Booking() {
                   Back
                 </button>
                 <button
-                  onClick={handleBooking}
-                  disabled={createBooking.isPending}
-                  className="flex-[2] bg-primary text-primary-foreground py-4 rounded-xl font-medium hover:bg-primary/90 transition-all disabled:opacity-60"
+                  onClick={() => setStep(5)}
+                  className="flex-[2] bg-primary text-primary-foreground py-4 rounded-xl font-medium hover:bg-primary/90 transition-all"
                 >
-                  {createBooking.isPending
-                    ? "Confirming..."
-                    : `Confirm Booking — ${fmtPrice(total)}`}
+                  Continue to Payment — {fmtPrice(total)}
                 </button>
               </div>
             </motion.div>
