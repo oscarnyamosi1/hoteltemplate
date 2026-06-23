@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import * as STATIC from "@/data/staticData";
 
-const STORE_KEY = "mevrose-offline-store";
+const STORE_KEY = "junction hotel-offline-store";
 
 function getStore() {
   try { return JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); }
@@ -11,7 +11,7 @@ function getStore() {
 function setStore(updates) {
   const s = { ...getStore(), ...updates };
   localStorage.setItem(STORE_KEY, JSON.stringify(s));
-  window.dispatchEvent(new CustomEvent("mevrose-update"));
+  window.dispatchEvent(new CustomEvent("junction hotel-update"));
 }
 
 function useStoreValue(key, fallback) {
@@ -24,8 +24,8 @@ function useStoreValue(key, fallback) {
       const v = getStore()[key];
       setValue(v !== undefined ? v : fallback);
     };
-    window.addEventListener("mevrose-update", handler);
-    return () => window.removeEventListener("mevrose-update", handler);
+    window.addEventListener("junction hotel-update", handler);
+    return () => window.removeEventListener("junction hotel-update", handler);
   }, []); // fallback is a module-level constant — safe to omit
   return value;
 }

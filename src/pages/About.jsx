@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Heart, Leaf, Star, Shield, Award } from "lucide-react";
 
 const TEAM = [
-  { name: "Arjun Mehta", title: "Founder & Chairman", img: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80", bio: "Visionary hotelier who spent 25 years in five-star hospitality before founding Mevrose in 2015." },
+  { name: "Arjun Mehta", title: "Founder & Chairman", img: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80", bio: "Visionary hotelier who spent 25 years in five-star hospitality before founding Junction hotel & Suites in 2015." },
   { name: "Isabelle Laurent", title: "General Manager", img: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80", bio: "Former manager of three award-winning European properties, now orchestrating flawless guest experiences." },
   { name: "Henri Laurent", title: "Executive Chef", img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80", bio: "Two Michelin stars in Paris before bringing his craft to the tropics. Renowned for ocean-to-table artistry." },
   { name: "Nadia Solis", title: "Director of Wellness", img: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80", bio: "Certified in Ayurvedic therapies, Nadia leads the most-lauded spa program in kisii." },
@@ -27,7 +27,7 @@ export default function About() {
     <div className="min-h-screen bg-background pt-24">
       {/* Hero */}
       <section className="relative h-[60vh] min-h-[400px] overflow-hidden">
-        <img src="https://images.unsplash.com/photo-1439130490301-25e322d88054?w=1920&q=90" alt="Mevrose Resort" className="w-full h-full object-cover" />
+        <img src="https://images.unsplash.com/photo-1439130490301-25e322d88054?w=1920&q=90" alt="Junction hotel & Suites Resort" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-b from-black/30 to-background" />
         <div className="absolute inset-0 flex items-center justify-center text-center px-6">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }}>
@@ -35,7 +35,7 @@ export default function About() {
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-4">
               Born from a <span className="font-serif italic">Dream</span>
             </h1>
-            <p className="text-white/70 max-w-xl mx-auto text-lg">Founded in 2015 by visionary hotelier Arjun Mehta, Mevrose was created with one purpose: to offer the most intimate, refined escape kisii has ever known.</p>
+            <p className="text-white/70 max-w-xl mx-auto text-lg">Founded in 2015 by visionary hotelier Arjun Mehta, Junction hotel & Suites was created with one purpose: to offer the most intimate, refined escape kisii has ever known.</p>
           </motion.div>
         </div>
       </section>
@@ -47,8 +47,8 @@ export default function About() {
             <p className="text-primary text-xs tracking-[0.3em] uppercase mb-4">The Beginning</p>
             <h2 className="text-3xl font-bold mb-6">A Sanctuary <span className="font-serif italic text-gradient-gold">Beyond Expectation</span></h2>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
-              <p>Mevrose began not as a business plan, but as a love letter to the ocean. Arjun Mehta first arrived on this remote atoll in 2010 and spent five years quietly acquiring and preserving the land, before building Mevrose villa by villa, ensuring nothing disturbed the reef below.</p>
-              <p>Today, Mevrose stands as a testament to what hotel-keeping can be when commerce yields to craft. We welcome no more than 76 guests at any given time. Every interaction, every meal, every moment is orchestrated by a team of 180 who take profound pride in their work.</p>
+              <p>Junction hotel & Suites began not as a business plan, but as a love letter to the ocean. Arjun Mehta first arrived on this remote atoll in 2010 and spent five years quietly acquiring and preserving the land, before building Junction hotel & Suites villa by villa, ensuring nothing disturbed the reef below.</p>
+              <p>Today, Junction hotel & Suites stands as a testament to what hotel-keeping can be when commerce yields to craft. We welcome no more than 76 guests at any given time. Every interaction, every meal, every moment is orchestrated by a team of 180 who take profound pride in their work.</p>
             </div>
           </motion.div>
           <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}

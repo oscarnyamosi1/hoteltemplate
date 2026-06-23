@@ -334,7 +334,7 @@ function MessagesTab() {
   const waNumbers = settings.whatsapp_numbers?.split(",").map(n => n.trim().replace(/\D/g,"")).filter(Boolean) || [];
 
   const buildWaUrl = (msg, number) => {
-    const text = `*New Guest Message — Mevrose Hotel*\n\nFrom: ${msg.name}\nEmail: ${msg.email}\nSubject: ${msg.subject || "General Enquiry"}\n\nMessage:\n${msg.message}`;
+    const text = `*New Guest Message — Junction hotel & Suites Hotel*\n\nFrom: ${msg.name}\nEmail: ${msg.email}\nSubject: ${msg.subject || "General Enquiry"}\n\nMessage:\n${msg.message}`;
     return `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
   };
 

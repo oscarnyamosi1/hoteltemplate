@@ -72,7 +72,7 @@ export default function Contact() {
             {/* WhatsApp quick contact */}
             {primaryWA && (
               <a
-                href={`https://wa.me/${primaryWA}?text=${encodeURIComponent("Hello, I'd like to enquire about Mevrose Hotel.")}`}
+                href={`https://wa.me/${primaryWA}?text=${encodeURIComponent("Hello, I'd like to enquire about Junction hotel & Suites Hotel.")}`}
                 target="_blank" rel="noopener noreferrer"
                 className="flex items-center gap-3 glass rounded-2xl px-6 py-4 border border-green-500/30 hover:border-green-500/60 transition-colors group mb-8"
               >

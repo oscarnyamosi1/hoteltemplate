@@ -13,7 +13,7 @@ export default function Footer() {
   });
 
   const logoUrl = settings?.logo_url;
-  const companyName = settings?.company_name || "MEVROSE";
+  const companyName = settings?.company_name || "Junction hotel & Suites";
   const companyEmail = settings?.email || "benkizbakers@gmail.com";
   const companyPhone = settings?.phone || "+254 795 404 843";
   const companyAddress = settings?.address || "Bosongo Kisii, Kenya";

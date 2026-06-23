@@ -17,7 +17,7 @@ export default function Loader() {
     <div id="loader">
     
       <div className="loader-logo">
-        Mevrose <span>Hotel & Suites.</span>
+        Junction hotel & Suites <span>Hotel & Suites.</span>
       </div>
 
       <div className="loader-bar">

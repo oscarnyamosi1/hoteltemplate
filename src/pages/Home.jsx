@@ -33,7 +33,7 @@ export default function Home() {
       {/* <Loader /> */}
       <section ref={heroRef} className="relative h-screen min-h-[700px] overflow-hidden">
         <motion.div style={{ y: heroY }} className="absolute inset-0 scale-110">
-          <img src={HERO_IMG} loading="lazy" alt="Mevrose Resort" className="w-full h-full object-cover" />
+          <img src={HERO_IMG} loading="lazy" alt="Junction hotel & Suites Resort" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/80" />
           <div className="absolute inset-0 bg-gradient-to-r from-background/60 to-transparent" />
         </motion.div>

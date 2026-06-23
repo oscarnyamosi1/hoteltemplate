@@ -45,7 +45,7 @@ export default function Gallery() {
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}>
             <p className="text-primary text-xs tracking-[0.3em] uppercase mb-4">Visual Journey</p>
             <h1 className="text-5xl md:text-6xl font-bold mb-4">The <span className="font-serif italic text-gradient-gold">Gallery</span></h1>
-            <p className="text-muted-foreground max-w-xl mx-auto">Experience the beauty of Mevrose through our lens.</p>
+            <p className="text-muted-foreground max-w-xl mx-auto">Experience the beauty of Junction hotel & Suites through our lens.</p>
           </motion.div>
         </div>
       </section>
