@@ -40,7 +40,7 @@ export default function FAQ() {
             <h1 className="text-5xl md:text-6xl font-bold mb-4">
               Frequently Asked <span className="font-serif italic text-gradient-cyan">Questions</span>
             </h1>
-            <p className="text-muted-foreground max-w-xl mx-auto">Everything you need to know about your stay at Mevrose Hotel & Resort.</p>
+            <p className="text-muted-foreground max-w-xl mx-auto">Everything you need to know about your stay at Junction Hotel & Suites.</p>
           </motion.div>
         </div>
       </section>

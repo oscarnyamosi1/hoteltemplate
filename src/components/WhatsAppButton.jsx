@@ -7,7 +7,7 @@ export default function WhatsAppButton() {
 
   const numbers = settings?.whatsapp_numbers?.split(",").map(n => n.trim()).filter(Boolean) || ["+254700000000"];
   const number = numbers[0]?.replace(/\D/g, "");
-  const text = encodeURIComponent("Hello, I'd like to enquire about Mevrose Hotel & Resort.");
+  const text = encodeURIComponent("Hello, I'd like to enquire about Junction Hotel & Suites.");
 
   if (!number) return null;
 

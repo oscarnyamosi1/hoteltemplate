@@ -20,8 +20,8 @@ const STATUS_STYLES = {
 };
 
 const FALLBACK_BOOKINGS = [
-  { id: 1, guestName: "Sophie Laurent", roomType: "Ocean Villa", checkIn: "2026-06-06", checkOut: "2026-06-12", totalPrice: 480000, status: "confirmed" },
-  { id: 2, guestName: "Marcus Chen", roomType: "Deluxe Overwater", checkIn: "2026-06-06", checkOut: "2026-06-09", totalPrice: 195000, status: "confirmed" },
+  { id: 1, guestName: "Sophie Laurent", roomType: "Special Villa", checkIn: "2026-06-06", checkOut: "2026-06-12", totalPrice: 480000, status: "confirmed" },
+  { id: 2, guestName: "Marcus Chen", roomType: "Deluxe in the Saburb", checkIn: "2026-06-06", checkOut: "2026-06-09", totalPrice: 195000, status: "confirmed" },
   { id: 3, guestName: "The Nakamura Family", roomType: "Family Beach Villa", checkIn: "2026-06-06", checkOut: "2026-06-13", totalPrice: 1050000, status: "pending" },
 ];
 

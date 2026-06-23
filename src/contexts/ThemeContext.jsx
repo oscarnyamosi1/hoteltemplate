@@ -13,14 +13,14 @@ const THEME_LABELS = {
 export function ThemeProvider({ children }) {
   const [theme, setThemeState] = useState(() => {
     if (typeof window !== "undefined") {
-      return localStorage.getItem("mevrose-theme") || "dark";
+      return localStorage.getItem("junctionhotel-theme") || "dark";
     }
     return "dark";
   });
 
   useEffect(() => {
     document.documentElement.setAttribute("data-theme", theme);
-    localStorage.setItem("mevrose-theme", theme);
+    localStorage.setItem("junctionhotel-theme", theme);
   }, [theme]);
 
   const setTheme = (t) => {

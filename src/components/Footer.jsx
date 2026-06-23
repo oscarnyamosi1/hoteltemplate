@@ -34,7 +34,7 @@ export default function Footer() {
               )}
               <div>
                 <p className="text-foreground font-semibold text-sm leading-none">{companyName}</p>
-                <p className="text-primary text-[10px] tracking-widest uppercase">Hotel & Resort</p>
+                <p className="text-primary text-[10px] tracking-widest uppercase">Hotel & Suites</p>
               </div>
             </div>
             <p className="text-muted-foreground text-sm leading-relaxed mb-6">
@@ -117,7 +117,7 @@ export default function Footer() {
 
         <div className="border-t border-border mt-12 pt-8 flex flex-col md:flex-row justify-between gap-4">
           <p className="text-xs text-muted-foreground">
-            &copy; {new Date().getFullYear()} {companyName} Hotel & Resort. All rights reserved.
+            &copy; {new Date().getFullYear()} {companyName} Hotel & Suites. All rights reserved.
           </p>
           <div className="flex gap-6">
             {["Privacy Policy", "Terms of Service", "Cookie Policy"].map(l => (

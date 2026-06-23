@@ -1,20 +1,20 @@
 export const ROOMS = [
   {
     id: 1, name: "Presidential Suite", type: "suite", pricePerNight: 12000, capacity: 4, available: true, featured: true,
-    imageUrl: "/pictures/suite.webp" || "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80",
+    imageUrl: "https://res.cloudinary.com/dw0l7b86h/image/upload/v1782149266/128685514_103024391661294_8638602601869430330_n_tc6tek.jpg?w=800&q=80",
     images: ["https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80","https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1200&q=80","https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=1200&q=80"],
     amenities: ["Ocean View","Private Pool","24hr Butler","King Bed","Spa Bath","Gourmet Minibar","Outdoor Terrace","Wine Cellar"],
-    size: "180m²", description: "The Presidential Suite represents the absolute pinnacle of luxury at Mevrose. Panoramic ocean views from every room, a private infinity pool, personal butler service, and an exclusive dining terrace curated by our Head of Design.",
+    size: "180m²", description: "The Presidential Suite represents the absolute pinnacle of luxury at Mevrose. Panoramic ocean views from every room, a private swimming pool, personal butler service, and an exclusive dining terrace curated by our Head of Design.",
   },
   {
-    id: 2, name: "Ocean Villa", type: "villa", pricePerNight: 240000, capacity: 6, available: true, featured: true,
+    id: 2, name: "Special Villa", type: "villa", pricePerNight: 24000, capacity: 6, available: true, featured: true,
     imageUrl: "/pictures/unnamed (1).webp" || "https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f?w=800&q=80",
     images: ["https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f?w=1200&q=80","https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&q=80","https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80"],
-    amenities: ["Private Beach","Infinity Pool","Private Chef","Three Bedrooms","Sunset Terrace","Personal Concierge"],
-    size: "320m²", description: "A private sanctuary over the water with its own stretch of beach, infinity pool, and dedicated chef. Perfect for families or groups seeking the ultimate Kisii escape.",
+    amenities: ["Swimming Pool","Private Chef","Three Bedrooms","Sunset Terrace","Personal Concierge"],
+    size: "320m²", description: "A private sanctuary over the water with its own stretch of beach, swimming pool, and dedicated chef. Perfect for families or groups seeking the ultimate Kisii escape.",
   },
   {
-    id: 3, name: "Deluxe Overwater", type: "deluxe", pricePerNight: 65000, capacity: 2, available: true, featured: true,
+    id: 3, name: "Deluxe in the Saburb", type: "deluxe", pricePerNight: 65000, capacity: 2, available: true, featured: true,
     imageUrl: "/pictures/unnamed (2).webp" || "https://images.unsplash.com/photo-1439130490301-25e322d88054?w=800&q=80",
     images: ["https://images.unsplash.com/photo-1439130490301-25e322d88054?w=1200&q=80","https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&q=80","https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&q=80"],
     amenities: ["Glass Floor","Water Slide","Snorkel Kit","King Bed","Outdoor Shower","Direct Lagoon Access"],
@@ -31,24 +31,18 @@ export const ROOMS = [
     id: 5, name: "Family Beach Villa", type: "family", pricePerNight: 150000, capacity: 6, available: true, featured: false,
     imageUrl: "/pictures/unnamed (4).webp" || "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800&q=80",
     images: ["https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=1200&q=80","https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80"],
-    amenities: ["Private Pool","Kids Room","Beach Access","Bunk Beds","Outdoor Kitchen","Game Zone"],
+    amenities: ["Swimming Pool","Kids Room","Beach Access","Bunk Beds","Outdoor Kitchen","Game Zone"],
     size: "220m²", description: "Designed for families who want it all — a private pool, a dedicated kids room, and direct beach access. Create memories that last a lifetime.",
   },
-  {
-    id: 6, name: "Lagoon Bungalow", type: "standard", pricePerNight: 32000, capacity: 2, available: true, featured: false,
-    imageUrl: "/pictures/unnamed (5).webp" || "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80",
-    images: ["https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1200&q=80","https://images.unsplash.com/photo-1439130490301-25e322d88054?w=1200&q=80"],
-    amenities: ["Lagoon View","Outdoor Shower","Kayak","Queen Bed","Hammock"],
-    size: "55m²", description: "Intimate and beautifully appointed, the Lagoon Bungalow is your gateway to a simple, soulful island life. Paddle out from your own jetty.",
-  },
+  
 ];
 
 export const GALLERY = [
   { id: 1, title: "Presidential Suite", category: "rooms", imageUrl: "/pictures/suite.webp" || "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80" },
-  { id: 2, title: "Infinity Pool", category: "amenities", imageUrl: "/pictures/unnamed (7).webp" || "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&q=80" },
+  { id: 2, title: "Swimming Pool", category: "amenities", imageUrl: "/pictures/unnamed (7).webp" || "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&q=80" },
   { id: 3, title: "Fine Dining", category: "dining", imageUrl: "/pictures/unnamed (8).webp" || "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80" },
   { id: 4, title: "Private Conference", category: "rooms", imageUrl: "/pictures/unnamed (12).webp" || "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80" },
-  { id: 5, title: "Ocean Villa", category: "rooms", imageUrl: "/pictures/unnamed (12).webp" || "https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f?w=1200&q=80" },
+  { id: 5, title: "Special Villa", category: "rooms", imageUrl: "/pictures/unnamed (12).webp" || "https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f?w=1200&q=80" },
   { id: 6, title: "Spa Treatment", category: "amenities", imageUrl: "/pictures/unnamed (14).webp" || "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&q=80" },
   { id: 7, title: "Water Sports", category: "activities", imageUrl: "/pictures/unnamed (25).webp" || "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&q=80" },
   { id: 8, title: "Sunset Bar", category: "dining", imageUrl: "/pictures/unnamed (27).webp" || "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&q=80" },
@@ -67,7 +61,7 @@ export const EVENTS = [
 ];
 
 export const PACKAGES = [
-  { id: 1, name: "Honeymoon Escape", category: "romance", price: 38000, originalPrice: 48000, imageUrl: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80", inclusions: ["Ocean Villa 3 nights","Couples Spa","Private Candlelit Dinner","Champagne on Arrival","Sunset Cruise"], duration: "3 nights", featured: true, description: "The ultimate romantic gateway, curated for two." },
+  { id: 1, name: "Honeymoon Escape", category: "romance", price: 38000, originalPrice: 48000, imageUrl: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80", inclusions: ["Special Villa 3 nights","Couples Spa","Private Candlelit Dinner","Champagne on Arrival","Sunset Cruise"], duration: "3 nights", featured: true, description: "The ultimate romantic gateway, curated for two." },
   { id: 2, name: "Wellness Retreat", category: "wellness", price: 22000, originalPrice: 29000, imageUrl: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&q=80", inclusions: ["Deluxe Room 5 nights","Daily Spa Treatment","Yoga at Sunrise","Holistic Nutrition Menu"], duration: "5 nights", featured: true, description: "Restore mind, body and soul by the ocean." },
   { id: 3, name: "Family Paradise", category: "family", price: 28000, originalPrice: 36000, imageUrl: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=80", inclusions: ["Family Suite 4 nights","Kids Club Access","Water Sports Pack","Cultural Excursion"], duration: "4 nights", featured: true, description: "Create unforgettable memories together." },
   { id: 4, name: "Explorer's Week", category: "adventure", price: 31000, originalPrice: 40000, imageUrl: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80", inclusions: ["Garden Suite 7 nights","Diving Certification","Fishing Trips","Island Hopping"], duration: "7 nights", featured: false, description: "Discover kisii like never before." },
@@ -76,8 +70,8 @@ export const PACKAGES = [
 ];
 
 export const TESTIMONIALS = [
-  { id: 1, guestName: "Sophie Laurent", rating: 5, comment: "An unparalleled experience. Every detail was attended to with such grace and precision.", stayDate: "April 2025", roomType: "Ocean Villa" },
-  { id: 2, guestName: "Marcus Chen", rating: 5, comment: "The overwater bungalow was a dream. Waking up to the sound of the ocean beneath you is something I'll carry forever.", stayDate: "March 2025", roomType: "Deluxe Overwater" },
+  { id: 1, guestName: "Sophie Laurent", rating: 5, comment: "An unparalleled experience. Every detail was attended to with such grace and precision.", stayDate: "April 2025", roomType: "Special Villa" },
+  { id: 2, guestName: "Marcus Chen", rating: 5, comment: "The overwater bungalow was a dream. Waking up to the sound of the ocean beneath you is something I'll carry forever.", stayDate: "March 2025", roomType: "Deluxe in the Saburb" },
   { id: 3, guestName: "Isabelle Moreau", rating: 5, comment: "We celebrated our anniversary here and it was beyond anything we imagined. Absolute perfection.", stayDate: "February 2025", roomType: "Presidential Suite" },
 ];
 
@@ -100,32 +94,32 @@ export const FAQS = [
 ];
 
 export const DEFAULT_SETTINGS = {
-  company_name: "Mevrose Hotel & Resort",
-  company_identity:"Hotel & Resort",
-  company_initial:"M",
+  company_name: "Junction Hotel & Suites",
+  company_identity:"Hotel & Suites",
+  company_initials:"JHR",
   tagline:"Where luxury meets quality",
   email: "oscarnyamosi2@gmail.com",
   phone: "+254 795 404 843",
   address: "Bosongo Kisii, Republic of Kenya",
   whatsapp_numbers: "+254 795 404 843",
   logo_url: "",
-  instagram_url: "https://instagram.com/mevroseresort",
-  facebook_url: "https://facebook.com/mevroseresort",
-  twitter_url: "https://twitter.com/mevroseresort",
+  instagram_url: "https://instagram.com/junctionhotelresort",
+  facebook_url: "https://facebook.com/junctionhotelresort",
+  twitter_url: "https://twitter.com/junctionhotelresort",
 };
 
 export const BOOKINGS = [
-  { id: 1, guestName: "Oscar Nymosi", roomType: "Ocean Villa", checkIn: "2026-06-06", checkOut: "2026-06-12", totalPrice: 480000, status: "confirmed", bookingReference: "BKZ-001" },
-  { id: 2, guestName: "Marcus Omariba", roomType: "Deluxe Overwater", checkIn: "2026-06-06", checkOut: "2026-06-09", totalPrice: 195000, status: "confirmed", bookingReference: "BKZ-002" },
-  { id: 3, guestName: "The Lerosho Family", roomType: "Family Beach Villa", checkIn: "2026-06-06", checkOut: "2026-06-13", totalPrice: 1050000, status: "pending", bookingReference: "BKZ-003" },
-  { id: 4, guestName: "Isabelle Bitutu", roomType: "Presidential Suite", checkIn: "2026-06-10", checkOut: "2026-06-15", totalPrice: 600000, status: "confirmed", bookingReference: "BKZ-004" },
+  { id: 1, guestName: "Oscar Nyamosi", roomType: "Special Villa", checkIn: "2026-06-06", checkOut: "2026-06-12", totalPrice: 480000, status: "confirmed", bookingReference: `${DEFAULT_SETTINGS.companyInitials}-001` },
+  { id: 2, guestName: "Marcus Omariba", roomType: "Deluxe in the Saburb", checkIn: "2026-06-06", checkOut: "2026-06-09", totalPrice: 195000, status: "confirmed", bookingReference: `${DEFAULT_SETTINGS.companyInitials}-002` },
+  { id: 3, guestName: "The Lerosho Family", roomType: "Family Beach Villa", checkIn: "2026-06-06", checkOut: "2026-06-13", totalPrice: 1050000, status: "pending", bookingReference: `${DEFAULT_SETTINGS.companyInitials}-003` },
+  { id: 4, guestName: "Isabelle Bitutu", roomType: "Presidential Suite", checkIn: "2026-06-10", checkOut: "2026-06-15", totalPrice: 600000, status: "confirmed", bookingReference: `${DEFAULT_SETTINGS.companyInitials}-004` }  ,
 ];
 
 export const STAFF_DASHBOARD = {
   stats: { arrivalsToday: 4, departuresToday: 3, currentOccupancy: 28, totalRooms: 38, pendingRequests: 7 },
   arrivals: [
-    { id: 1, guestName: "Sophie Laurent", roomNumber: "101", roomType: "Ocean Villa", checkIn: "2026-06-06", checkOut: "2026-06-12", guests: 2, status: "confirmed" },
-    { id: 2, guestName: "Marcus Chen", roomNumber: "204", roomType: "Deluxe Overwater", checkIn: "2026-06-06", checkOut: "2026-06-09", guests: 2, status: "confirmed" },
+    { id: 1, guestName: "Sophie Laurent", roomNumber: "101", roomType: "Special Villa", checkIn: "2026-06-06", checkOut: "2026-06-12", guests: 2, status: "confirmed" },
+    { id: 2, guestName: "Marcus Chen", roomNumber: "204", roomType: "Deluxe in the Saburb", checkIn: "2026-06-06", checkOut: "2026-06-09", guests: 2, status: "confirmed" },
     { id: 3, guestName: "The Nakamura Family", roomNumber: "302", roomType: "Family Beach Villa", checkIn: "2026-06-06", checkOut: "2026-06-13", guests: 4, status: "pending" },
     { id: 4, guestName: "Isabelle Moreau", roomNumber: "115", roomType: "Presidential Suite", checkIn: "2026-06-06", checkOut: "2026-06-08", guests: 2, status: "confirmed" },
   ],
@@ -145,11 +139,11 @@ export const CONTACT_MESSAGES = [];
 
 // edited by oscar
 
-export const HERO_IMG = "https://res.cloudinary.com/dw0l7b86h/image/upload/v1782120998/unnamed_3_oc7dnd.webp";
+export const HERO_IMG = "https://res.cloudinary.com/dw0l7b86h/image/upload/v1782149268/128640342_103034588326941_8276697861969918788_n_gjpnjz.jpg";
 
 export const EXPERIENCES = [
   { title: "Fine Dining", desc: "Michelin-starred cuisine with ocean views", img: "https://res.cloudinary.com/dw0l7b86h/image/upload/v1782120923/unnamed_38_ugg4rk.webp", span: "col-span-1 row-span-2" },
-  { title: "Infinity Pool", desc: "Where water meets the horizon", img: "/pictures/unnamed (50).webp" || "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80", span: "col-span-1" },
+  { title: "Swimming Pool", desc: "Where water meets the horizon", img: "/pictures/unnamed (50).webp" || "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80", span: "col-span-1" },
   { title: "Spa & Wellness", desc: "Holistic treatments by the sea", img: "/pictures/unnamed (40).webp" || "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&q=80", span: "col-span-1" },
   { title: "Water Sports", desc: "Adventure on crystal waters", img: "/pictures/unnamed (41).webp" || "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&q=80", span: "col-span-1" },
   { title: "Private Beach", desc: "Your own stretch of paradise", img: "/pictures/unnamed (43).webp" || "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80", span: "col-span-1" },
@@ -159,14 +153,14 @@ export const EXPERIENCES = [
 export const FALLBACK_ROOMS = ROOMS
 
 export const FALLBACK_PACKAGES = [
-  { id: 1, name: "Honeymoon Escape", category: "romance", price: 380000, originalPrice: 480000, imageUrl: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80", inclusions: ["Ocean Villa 3 nights","Couples Spa","Private Dinner","Champagne"], duration: "3 nights", featured: true, description: "The ultimate romantic getaway." },
+  { id: 1, name: "Honeymoon Escape", category: "romance", price: 380000, originalPrice: 480000, imageUrl: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80", inclusions: ["Special Villa 3 nights","Couples Spa","Private Dinner","Champagne"], duration: "3 nights", featured: true, description: "The ultimate romantic getaway." },
   { id: 2, name: "Wellness Retreat", category: "wellness", price: 220000, originalPrice: 290000, imageUrl: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&q=80", inclusions: ["Deluxe Room 5 nights","Daily Spa","Yoga"], duration: "5 nights", featured: true, description: "Restore body and soul." },
   { id: 3, name: "Family Paradise", category: "family", price: 280000, originalPrice: 360000, imageUrl: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=80", inclusions: ["Family Suite 4 nights","Kids Club","Water Sports"], duration: "4 nights", featured: true, description: "Create memories for all." },
 ];
 
 export const FALLBACK_TESTIMONIALS = [
-  { id: 1, guestName: "Sophie Laurent", rating: 5, comment: "An unparalleled experience. Every detail was attended to with such grace and precision.", stayDate: "April 2025", roomType: "Ocean Villa" },
-  { id: 2, guestName: "Marcus Chen", rating: 5, comment: "The overwater bungalow was a dream. Waking up to the sound of the ocean beneath you is something I'll carry forever.", stayDate: "March 2025", roomType: "Deluxe Overwater" },
+  { id: 1, guestName: "Sophie Laurent", rating: 5, comment: "An unparalleled experience. Every detail was attended to with such grace and precision.", stayDate: "April 2025", roomType: "Special Villa" },
+  { id: 2, guestName: "Marcus Chen", rating: 5, comment: "The overwater bungalow was a dream. Waking up to the sound of the ocean beneath you is something I'll carry forever.", stayDate: "March 2025", roomType: "Deluxe in the Saburb" },
   { id: 3, guestName: "Isabelle Moreau", rating: 5, comment: "We celebrated our anniversary here and it was beyond anything we imagined. Absolute perfection.", stayDate: "February 2025", roomType: "Presidential Suite" },
 ];
 

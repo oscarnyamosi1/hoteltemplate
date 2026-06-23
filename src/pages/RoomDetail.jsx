@@ -9,7 +9,7 @@ const FALLBACK = {
   imageUrl: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80",
   images: ["https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80","https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1200&q=80","https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=1200&q=80"],
   amenities: ["Ocean View","Private Pool","24hr Butler","King Bed","Spa Bath","Gourmet Minibar","Outdoor Terrace","Curated Wine Cellar"],
-  size: "180m²", description: "The Presidential Suite represents the absolute pinnacle of luxury at Mevrose. Offering panoramic ocean views from every room, this suite features a private infinity pool, personal butler service, and an exclusive dining terrace. Curated by our Head of Design, every detail reflects our commitment to creating transformative experiences."
+  size: "180m²", description: "The Presidential Suite represents the absolute pinnacle of luxury at Mevrose. Offering panoramic ocean views from every room, this suite features a private swimming pool, personal butler service, and an exclusive dining terrace. Curated by our Head of Design, every detail reflects our commitment to creating transformative experiences."
 };
 
 export default function RoomDetail() {

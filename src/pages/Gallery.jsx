@@ -8,7 +8,7 @@ const FALLBACK = [
   { id: 2, title: "Infinity Pool", category: "amenities", imageUrl: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&q=80" },
   { id: 3, title: "Fine Dining", category: "dining", imageUrl: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80" },
   { id: 4, title: "Private Beach", category: "resort", imageUrl: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80" },
-  { id: 5, title: "Ocean Villa", category: "rooms", imageUrl: "https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f?w=1200&q=80" },
+  { id: 5, title: "Special Villa", category: "rooms", imageUrl: "https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f?w=1200&q=80" },
   { id: 6, title: "Spa Treatment", category: "amenities", imageUrl: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&q=80" },
   { id: 7, title: "Water Sports", category: "activities", imageUrl: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&q=80" },
   { id: 8, title: "Sunset Bar", category: "dining", imageUrl: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&q=80" },

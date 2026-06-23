@@ -3,9 +3,9 @@ import { createContext, useContext, useState } from "react";
 const AuthContext = createContext(null);
 
 const DEMO_USERS = [
-  { id: 1, name: "Alex Guest", email: "guest@mevrose.com", role: "guest" },
-  { id: 2, name: "Maria Staff", email: "staff@mevrose.com", role: "staff" },
-  { id: 3, name: "James Admin", email: "admin@mevrose.com", role: "admin" },
+  { id: 1, name: "Alex Guest", email: "guest@junctionhotel.com", role: "guest" },
+  { id: 2, name: "Maria Staff", email: "staff@junctionhotel.com", role: "staff" },
+  { id: 3, name: "James Admin", email: "admin@junctionhotel.com", role: "admin" },
 ];
 
 export function AuthProvider({ children }) {

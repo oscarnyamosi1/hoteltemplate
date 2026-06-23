@@ -52,38 +52,39 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
         <Link href="/">
-          <div className="flex items-center gap-2 cursor-pointer">
-            <div className="w-8 h-8 rounded-lg bg-primary/20 border border-primary/40 flex items-center justify-center font-['Clash_Display'] font-black">
-              <span className="text-primary font-bold text-sm">{DEFAULT_SETTINGS.company_initial}</span>
+          <div className="flex items-center gap-2 mr-8 cursor-pointer">
+            <div className="w-18 h-18  border-primary/40 flex items-center justify-center font-['Clash_Display'] font-black">
+              <img className="rounded-lg" src="https://res.cloudinary.com/dw0l7b86h/image/upload/v1782149267/logo_atn0js.jpg" alt="junction hotel and suites logo" loading="lazy" />
+              {/* <span className="text-primary font-bold text-sm">{DEFAULT_SETTINGS.company_initial}</span> */}
             </div>
             <div>
-              <p className="text-foreground font-semibold text-sm leading-none tracking-wide">{companyName}</p>
-              <p className="text-primary text-[10px] tracking-widest uppercase leading-none">{companyIdentity}</p>
+              <p className="text-foreground font-semibold text-[15px] leading-none tracking-wide">{companyName}</p>
+              <p className="text-primary text-[11px] tracking-widest uppercase leading-none">{companyIdentity}</p>
             </div>
           </div>
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden lg:flex items-center gap-6">
+        <div className="hidden lg:flex mr-10 items-center gap-6">
           {links.map(l => (
             <Link key={l.href} href={l.href}>
-              <span className={`text-xs tracking-wide transition-colors cursor-pointer ${
+              <span className={`text-lg tracking-wide transition-colors cursor-pointer ${
                 location === l.href ? "text-primary" : "text-foreground/70 hover:text-foreground"
               }`}>{l.label}</span>
             </Link>
           ))}
           {isStaff && (
             <Link href="/staff">
-              <span className={`text-xs tracking-wide cursor-pointer ${location === "/staff" ? "text-secondary" : "text-secondary/70 hover:text-secondary"}`}>Staff</span>
+              <span className={`text-lg tracking-wide cursor-pointer ${location === "/staff" ? "text-secondary" : "text-secondary/70 hover:text-secondary"}`}>Staff</span>
             </Link>
           )}
           {isAdmin && (
             <>
               <Link href="/admin">
-                <span className={`text-xs cursor-pointer ${location === "/admin" ? "text-secondary" : "text-secondary/70 hover:text-secondary"}`}>Admin</span>
+                <span className={`text-lg cursor-pointer ${location === "/admin" ? "text-secondary" : "text-secondary/70 hover:text-secondary"}`}>Admin</span>
               </Link>
               <Link href="/super-admin">
-                <span className={`text-xs cursor-pointer ${location === "/super-admin" ? "text-secondary" : "text-secondary/60 hover:text-secondary"}`}>⚙ Super</span>
+                <span className={`text-lg cursor-pointer ${location === "/super-admin" ? "text-secondary" : "text-secondary/60 hover:text-secondary"}`}>⚙ Super</span>
               </Link>
             </>
           )}
@@ -104,7 +105,7 @@ export default function Navbar() {
           <div className="relative">
             <button
               onClick={() => setRoleOpen(!roleOpen)}
-              className="flex items-center gap-1.5 glass px-3 py-1.5 rounded-full text-xs text-foreground/70 hover:text-foreground transition-colors"
+              className="flex items-center gap-1.5 glass px-3 py-1.5 rounded-full text-lg text-foreground/70 hover:text-foreground transition-colors"
             >
               <span className={`w-1.5 h-1.5 rounded-full ${user?.role === "admin" ? "bg-secondary" : user?.role === "staff" ? "bg-green-400" : "bg-primary"}`} />
               {user?.name}
@@ -118,7 +119,7 @@ export default function Navbar() {
                   exit={{ opacity: 0, y: 8 }}
                   className="absolute right-0 top-full mt-2 glass-strong rounded-xl overflow-hidden min-w-[180px] shadow-xl border border-border"
                 >
-                  <p className="text-xs text-muted-foreground px-4 py-2 border-b border-border">Switch Demo Role</p>
+                  <p className="text-lg text-muted-foreground px-4 py-2 border-b border-border">Switch Demo Role</p>
                   {DEMO_USERS.map(u => (
                     <button
                       key={u.id}
@@ -126,7 +127,7 @@ export default function Navbar() {
                       className={`w-full text-left px-4 py-2.5 text-sm transition-colors hover:bg-primary/10 flex items-center gap-2 ${user?.id === u.id ? "text-primary" : "text-foreground/70"}`}
                     >
                       <span className={`w-1.5 h-1.5 rounded-full ${u.role === "admin" ? "bg-secondary" : u.role === "staff" ? "bg-green-400" : "bg-primary"}`} />
-                      {u.name} <span className="text-muted-foreground text-xs">({u.role})</span>
+                      {u.name} <span className="text-muted-foreground text-lg">({u.role})</span>
                     </button>
                   ))}
                 </motion.div>

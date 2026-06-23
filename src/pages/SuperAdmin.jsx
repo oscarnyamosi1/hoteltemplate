@@ -85,16 +85,16 @@ function SettingsTab() {
   };
 
   const fields = [
-    { key: "company_name", label: "Company Name", type: "text", placeholder: "Mevrose Hotel & Resort" },
+    { key: "company_name", label: "Company Name", type: "text", placeholder: "Junction Hotel & Suites" },
     { key: "tagline", label: "Tagline", type: "text", placeholder: "Where Luxury Meets Standard" },
     { key: "email", label: "Business Email", type: "email", placeholder: "oscarnyamosi2@gmail.com" },
     { key: "phone", label: "Phone Number", type: "text", placeholder: "+254 800 000 000" },
     { key: "address", label: "Address", type: "text", placeholder: "Kisii Bosongo, Kenya" },
     { key: "whatsapp_numbers", label: "WhatsApp Numbers (comma-separated)", type: "text", placeholder: "+254795404843, +254707091550" },
     { key: "logo_url", label: "Logo Image URL", type: "url", placeholder: "https://example.com/logo.png" },
-    { key: "facebook_url", label: "Facebook URL", type: "url", placeholder: "https://facebook.com/mevroseresort" },
-    { key: "instagram_url", label: "Instagram URL", type: "url", placeholder: "https://instagram.com/mevroseresort" },
-    { key: "twitter_url", label: "Twitter / X URL", type: "url", placeholder: "https://x.com/mevroseresort" },
+    { key: "facebook_url", label: "Facebook URL", type: "url", placeholder: "https://facebook.com/junctionhotelresort" },
+    { key: "instagram_url", label: "Instagram URL", type: "url", placeholder: "https://instagram.com/junctionhotelresort" },
+    { key: "twitter_url", label: "Twitter / X URL", type: "url", placeholder: "https://x.com/junctionhotelresort" },
   ];
 
   return (
@@ -404,8 +404,8 @@ function RoomsTab() {
 
   const FALLBACK = [
     { id: 1, name: "Presidential Suite", type: "suite", pricePerNight: 12000, capacity: 4, available: true },
-    { id: 2, name: "Ocean Villa", type: "villa", pricePerNight: 240000, capacity: 6, available: true },
-    { id: 3, name: "Deluxe Overwater", type: "deluxe", pricePerNight: 65000, capacity: 2, available: true },
+    { id: 2, name: "Special Villa", type: "villa", pricePerNight: 24000, capacity: 6, available: true },
+    { id: 3, name: "Deluxe in the Saburb", type: "deluxe", pricePerNight: 65000, capacity: 2, available: true },
     { id: 4, name: "Garden Deluxe", type: "deluxe", pricePerNight: 42000, capacity: 2, available: false },
     { id: 5, name: "Family Beach Villa", type: "family", pricePerNight: 150000, capacity: 6, available: true },
     { id: 6, name: "Lagoon Bungalow", type: "standard", pricePerNight: 32000, capacity: 2, available: true },

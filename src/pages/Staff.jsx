@@ -7,8 +7,8 @@ import { useGetStaffDashboard, useListServiceRequests, useUpdateServiceRequest }
 
 const FALLBACK_STATS = { arrivalsToday: 4, departuresToday: 3, currentOccupancy: 28, totalRooms: 38, pendingRequests: 7 };
 const FALLBACK_ARRIVALS = [
-  { id: 1, guestName: "Sophie Laurent", roomNumber: "101", roomType: "Ocean Villa", checkIn: "2026-06-06", checkOut: "2026-06-12", guests: 2, status: "confirmed" },
-  { id: 2, guestName: "Marcus Chen", roomNumber: "204", roomType: "Deluxe Overwater", checkIn: "2026-06-06", checkOut: "2026-06-09", guests: 2, status: "confirmed" },
+  { id: 1, guestName: "Sophie Laurent", roomNumber: "101", roomType: "Special Villa", checkIn: "2026-06-06", checkOut: "2026-06-12", guests: 2, status: "confirmed" },
+  { id: 2, guestName: "Marcus Chen", roomNumber: "204", roomType: "Deluxe in the Saburb", checkIn: "2026-06-06", checkOut: "2026-06-09", guests: 2, status: "confirmed" },
   { id: 3, guestName: "The Nakamura Family", roomNumber: "302", roomType: "Family Beach Villa", checkIn: "2026-06-06", checkOut: "2026-06-13", guests: 4, status: "pending" },
   { id: 4, guestName: "Isabelle Moreau", roomNumber: "115", roomType: "Presidential Suite", checkIn: "2026-06-06", checkOut: "2026-06-08", guests: 2, status: "confirmed" },
 ];

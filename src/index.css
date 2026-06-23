@@ -219,4 +219,6 @@ html[data-theme="warm"] {
   .font-serif { font-family: var(--app-font-serif); }
 }
 
-
+html{
+  font-size: 12px;
+}

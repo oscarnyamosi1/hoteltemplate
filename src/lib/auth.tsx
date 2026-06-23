@@ -28,7 +28,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     }
     setUser({
       id: 1,
-      email: `${role}@mevrose.com`,
+      email: `${role}@junctionhotel.com`,
       name: role === "admin" ? "Admin User" : role === "staff" ? "Staff User" : "Guest User",
       role,
       createdAt: new Date().toISOString(),
